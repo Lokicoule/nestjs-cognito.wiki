@@ -84,6 +84,7 @@ Perfect ! There is one last step missing to be able to run the test !
 ```sh
 COGNITO_CLIENT_ID=YOUR_COGNITO_APPLICATION_CLIENT
 COGNITO_REGION=COGNITO_REGION
+COGNITO_USER_POOL_ID=USER_POOL_ID
 FLIPPER_EMAIL=flipper@dolphin.com
 FLIPPER_PASSWORD=password
 BLUE_EMAIL=blue@shark.com
